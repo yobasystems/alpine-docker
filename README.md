@@ -29,7 +29,6 @@ This Container image [(yobasystems/alpine-docker)](https://hub.docker.com/r/yoba
 - [Source Repositories](#source-repositories)
 - [Container Registries](#container-registries)
 - [Links](#links)
-- [Donation](#donation)
 
 ## 🏔️ What is Alpine Linux?
 
